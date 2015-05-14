@@ -9,7 +9,7 @@ Ledger::set('drivers.reader.csv', 'SpreadsheetParser');
 Ledger::set('drivers.writer.csv', 'SpreadsheetParser');
 ```
 
-If you want to add your own impementation of existing drivers or add a new one, you can register a new driver. This river should implement `Maatwebsite\Clerk\Drivers\DriverInterface`.
+If you want to add your own impementation of existing drivers or add a new one, you can register a new driver. This driver should implement `Maatwebsite\Clerk\Drivers\DriverInterface`.
 
 ```php
 
