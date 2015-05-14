@@ -5,8 +5,8 @@ Clerk has a lot of drivers for all different file types. You can easily swap the
 ```php
 Ledger::set('drivers.{reader/writer}.{type:csv/pdf/..}', '{name});
 
-Ledger::set('drivers.reader.csv, 'SpreadsheetParser');
-Ledger::set('drivers.writer.csv, 'SpreadsheetParser');
+Ledger::set('drivers.reader.csv', 'SpreadsheetParser');
+Ledger::set('drivers.writer.csv', 'SpreadsheetParser');
 ```
 
 If you want to add your own impementation of existing drivers or add a new one, you can register a new driver. This river should implement `Maatwebsite\Clerk\Drivers\DriverInterface`.
