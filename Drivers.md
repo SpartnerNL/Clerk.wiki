@@ -25,42 +25,42 @@ The `CustomCsvDriver` is now registered and set as default. The system now knows
 
 ## Excel
 
-#### Readers
+**Readers**
 
 * PHPExcel (default)
 * SpreadsheetParser
 
-#### Writers
+**Writers**
 
 * PHPExcel (default)
 
-# Csv
+## Csv
 
-## Readers
+**Readers**
 
 * LeagueCsv (default)
 * PHPExcel
 * SpreadsheetParser
 
-## Writers
+**Writers**
 
 * LeagueCsv (default)
 * PHPExcel
 
-# PDF
+## PDF
 
-## Readers
+**Readers**
 
-## Writers
+**Writers**
 
 * Snappy (default)
 
-# Word
+## Word
 
-## Readers
+**Readers**
 
 * PHPWord (default)
 
-## Writers
+**Writers**
 
 * PHPWord (default)
