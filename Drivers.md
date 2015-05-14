@@ -23,14 +23,14 @@ Ledger::register('reader.csv', function() {
 
 The `CustomCsvDriver` is now registered and set as default. The system now knows where it can find the custom classes.
 
-# Excel
+## Excel
 
-## Readers
+#### Readers
 
 * PHPExcel (default)
 * SpreadsheetParser
 
-## Writers
+#### Writers
 
 * PHPExcel (default)
 
