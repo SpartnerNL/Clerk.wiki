@@ -1,5 +1,3 @@
-# Excel
-
 Clerk has a lot of drivers for all different file types. You can easily swap them in the config:
 
 ```php
@@ -24,6 +22,8 @@ Ledger::register('reader.csv', function() {
 ```
 
 The `CustomCsvDriver` is now registered and set as default. The system now knows where it can find the custom classes.
+
+# Excel
 
 ## Readers
 
