@@ -23,7 +23,7 @@ Ledger::register('reader.csv', function() {
 });
 ```
 
-The `CustomCsvDriver` is now registered and set as default. The system now nows where it can find the custom classes.
+The `CustomCsvDriver` is now registered and set as default. The system now knows where it can find the custom classes.
 
 ## Readers
 
